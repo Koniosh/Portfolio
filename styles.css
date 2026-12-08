@@ -11,3 +11,19 @@
 .portrait-art .floating-tag{z-index:3}
 .contact-actions{flex-wrap:wrap}
 @media(max-width:900px){.portrait-card{width:min(280px,75%)}.portrait-card img{height:330px}}
+
+
+/* Expanded experience, skills and achievements */
+.experience-points{margin:14px 0 0;padding-left:18px;color:#a5aeba;font-size:12px;line-height:1.85}
+.experience-points li{padding-left:3px;margin:0 0 5px}
+.experience-points li::marker{color:var(--accent)}
+.timeline-content .project-link{margin-top:18px}
+.skills-grid{grid-template-columns:repeat(4,1fr)}
+.skill-group{min-height:205px}
+.achievement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.achievement-card{position:relative;min-height:190px;padding:25px;border:1px solid var(--line);background:var(--panel);border-radius:4px}
+.achievement-index{font:10px var(--mono);letter-spacing:.12em;color:var(--accent)}
+.achievement-card h3{font:700 18px var(--display);margin:28px 0 10px}
+.achievement-card p{font-size:12px;line-height:1.8;color:#a5aeba;margin:0}
+@media(max-width:900px){.skills-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.achievement-grid{grid-template-columns:1fr}.achievement-card{min-height:150px}.achievement-card h3{margin-top:18px}}
