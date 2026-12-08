@@ -1,7 +1,5 @@
 # Shivanshi Upadhyay — Developer Portfolio
 
-- Link : https://koniosh.github.io/Portfolio/
-
 ## Contact
 
 - Email: shivanshidm@gmail.com
